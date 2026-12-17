@@ -1,0 +1,22 @@
+# Dépendances
+node_modules/
+
+# CSS généré par Tailwind
+public/css/output.css
+
+# Variables d'environnement
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Système / éditeurs
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
